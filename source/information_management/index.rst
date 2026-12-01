@@ -55,3 +55,9 @@ Information Management
         :link-type: url
 
         In distributed database systems, **patterns of data distribution** determine how data is stored across multiple servers or locations. Appropriate choices influence reliability, scalability, performance, and security. Three common patterns are **replication**, **vertical partitioning**, and **horizontal partitioning**.
+
+    .. grid-item-card:: Client-Server Databases
+        :link: ./client_server_databases
+        :link-type: url
+
+        A **client-server database** is a database architecture in which a central database server manages and stores data, while multiple client applications connect to this server over a network to access and manipulate that data.

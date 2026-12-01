@@ -99,6 +99,7 @@ Table of Contents
     information_management/db_administration
     information_management/distributed_db
     information_management/data_distribution
+    information_management/client_server_databases
 
 .. toctree::
     :maxdepth: 1
